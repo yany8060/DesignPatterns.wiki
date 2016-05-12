@@ -2,6 +2,7 @@ Welcome to the DesignPatterns wiki!
 > 易维护、易扩展、易复用、灵活多样  
 > 对于扩展开放（Open for extension） 对于更改封闭（Closed for modification）  
 > 强内聚、松耦合
+> 编程是门艺术，这样大批量的改动，显然是非常丑陋的做法
 
 ### 单一职责原则
 * 就一个类而言，应该仅有一个引起它变化的原因
